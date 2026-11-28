@@ -18,4 +18,9 @@ window.addEventListener('scroll', () => {
   } else {
     header.classList.remove('scrolled');
   }
+  navLinks.classList.remove('active');});
+  document.addEventListener('click', (e) => {
+  if (!menuBtn.contains(e.target) && !navLinks.contains(e.target)) {
+    navLinks.classList.remove('active');
+  }
 });
