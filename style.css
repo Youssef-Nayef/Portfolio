@@ -311,6 +311,8 @@ nav {
   color: #ffffff;
   font-size: 1.8rem;
   cursor: pointer;
+  position: relative;
+  z-index: 1001;
 }
 
 header.scrolled {
@@ -334,6 +336,7 @@ header.scrolled {
     background-color: #111111;
     padding: 20px 0;
     text-align: center;
+    z-index: 1000;
   }
 
   .nav-links.active {
