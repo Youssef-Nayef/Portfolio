@@ -340,6 +340,6 @@ header.scrolled {
   }
 
   .nav-links.active {
-    display: flex;
+    display: flex !important;
   }
 }
